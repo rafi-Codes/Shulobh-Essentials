@@ -1,0 +1,203 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 1060,
+      "title": "Home",
+      "page": "light",
+      "is_interactive": true
+    },
+    {
+      "file": "Campaign.dc.html",
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 900,
+      "title": "Campaign",
+      "page": "light"
+    },
+    {
+      "file": "Join.dc.html",
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 960,
+      "title": "Join",
+      "page": "light"
+    },
+    {
+      "file": "Order.dc.html",
+      "x": 1410,
+      "y": 0,
+      "w": 390,
+      "h": 860,
+      "title": "Order",
+      "page": "light"
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 0,
+      "y": 1300,
+      "w": 390,
+      "h": 900,
+      "title": "Sign in",
+      "page": "light"
+    },
+    {
+      "file": "Signup.dc.html",
+      "x": 470,
+      "y": 1300,
+      "w": 390,
+      "h": 1000,
+      "title": "Sign up",
+      "page": "light"
+    },
+    {
+      "file": "Delivery.dc.html",
+      "x": 940,
+      "y": 1300,
+      "w": 390,
+      "h": 960,
+      "title": "Delivery",
+      "page": "light"
+    },
+    {
+      "file": "Wholesaler.dc.html",
+      "x": 0,
+      "y": 2420,
+      "w": 1000,
+      "h": 760,
+      "title": "Wholesaler",
+      "page": "light"
+    },
+    {
+      "file": "Admin.dc.html",
+      "x": 1080,
+      "y": 2420,
+      "w": 1000,
+      "h": 760,
+      "title": "Admin",
+      "page": "light"
+    },
+    {
+      "file": "DarkHome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 1060,
+      "title": "Home (dark)",
+      "page": "dark",
+      "is_interactive": true
+    },
+    {
+      "file": "DarkCampaign.dc.html",
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 900,
+      "title": "Campaign (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkJoin.dc.html",
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 960,
+      "title": "Join (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkOrder.dc.html",
+      "x": 1410,
+      "y": 0,
+      "w": 390,
+      "h": 860,
+      "title": "Order (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkLogin.dc.html",
+      "x": 0,
+      "y": 1300,
+      "w": 390,
+      "h": 900,
+      "title": "Sign in (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkSignup.dc.html",
+      "x": 470,
+      "y": 1300,
+      "w": 390,
+      "h": 1000,
+      "title": "Sign up (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkDelivery.dc.html",
+      "x": 940,
+      "y": 1300,
+      "w": 390,
+      "h": 960,
+      "title": "Delivery (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkWholesaler.dc.html",
+      "x": 0,
+      "y": 2420,
+      "w": 1000,
+      "h": 760,
+      "title": "Wholesaler (dark)",
+      "page": "dark"
+    },
+    {
+      "file": "DarkAdmin.dc.html",
+      "x": 1080,
+      "y": 2420,
+      "w": 1000,
+      "h": 760,
+      "title": "Admin (dark)",
+      "page": "dark"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t",
+      "x": 0,
+      "y": -260,
+      "w": 240,
+      "maxW": 1840,
+      "text": "Shulobh Round 1 screens",
+      "kind": "title1",
+      "page": "light"
+    },
+    {
+      "id": "td",
+      "x": 0,
+      "y": -260,
+      "w": 240,
+      "maxW": 1840,
+      "text": "Shulobh Round 1 screens, dark theme",
+      "kind": "title1",
+      "page": "dark"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [
+    {
+      "id": "light",
+      "name": "Light"
+    },
+    {
+      "id": "dark",
+      "name": "Dark"
+    }
+  ]
+}

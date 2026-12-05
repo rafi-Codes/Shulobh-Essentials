@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wholesaler (dark)</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+body{margin:0;line-height:1.5;font-family:'Kalpurush','Noto Sans Bengali',sans-serif;color:#EDF6F3}
+.p{width:390px;height:844px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column}
+.top{background:#2E5B41;color:#F9F7EF;margin:16px 16px 0;padding:22px 20px;border-radius:24px;border-bottom:4px solid #D9D0AC}.top h1{margin:0;font-size:20px;font-weight:700}
+.main{flex:1;padding:20px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.card{background:#183524;border:1px solid #2E5B41;border-radius:20px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:12px}
+.btn{background:#D9D0AC;color:#06130B;border:0;border-radius:9999px;min-height:54px;font:600 16px 'Kalpurush','Noto Sans Bengali',sans-serif;width:100%}
+.alt{background:transparent;color:#D9D0AC;border:2px solid #D9D0AC}
+.m{color:#B6D4CA;font-size:13px}.w{color:#D9D0AC;font-weight:600}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar{height:10px;background:#06130B;border-radius:9999px;overflow:hidden}.bar i{display:block;height:100%;background:#A1F4C1;border-radius:9999px}
+.sv{background:#2E5B41;color:#A1F4C1;border-radius:9999px;padding:3px 12px;font-weight:600;font-size:13px}
+.nav{display:flex;background:#183524;margin:0 16px 16px;padding:8px;border-radius:9999px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:1px solid #2E5B41}.nav span{flex:1;text-align:center;padding:12px 0;font-size:13px;color:#B6D4CA;border-radius:9999px}.nav .a{background:#2E5B41;color:#A1F4C1;font-weight:700}
+.in{border:1px solid #44815D;border-radius:14px;min-height:54px;padding:0 16px;display:flex;align-items:center;box-sizing:border-box;background:#06130B;color:#B6D4CA}
+.dc{display:flex;gap:12px}.dc b{flex:1;min-height:56px;border:2px solid #70CF98;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;background:#06130B}
+.chip{border:1px solid #44815D;border-radius:9999px;padding:10px 18px;font-size:14px;background:#183524;color:#EDF6F3}.chip.s{background:#D9D0AC;color:#06130B;border-color:#D9D0AC}
+.step{height:6px;flex:1;border-radius:9999px;background:#2E5B41}.step.s{background:#A1F4C1}
+.lbl{font-size:13px;font-weight:600;color:#EDF6F3}
+</style>
+</helmet>
+<div style="width:1000px;height:760px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column"><div class="top" style="display:flex;justify-content:space-between"><h1>Wholesaler portal</h1><span style="color:#F0FDFA;font-size:13px">Demo data</span></div><div style="flex:1;display:flex;gap:24px;padding:28px"><div class="card" style="flex:3"><h2>Open demand</h2><div class="row m"><span style="flex:2">Product and area</span><span style="flex:1">Pooled</span><span style="flex:1">Deadline</span></div><div class="row" style="padding:14px 0;border-top:1px solid #2E5B41"><span style="flex:2">Soybean oil 5 L · Mirpur</span><span style="flex:1">62 bottles</span><span style="flex:1" class="m">Closes 8 Dec</span></div><div class="row" style="padding:14px 0;border-top:1px solid #2E5B41"><span style="flex:2">Chili powder 500 g · Mirpur</span><span style="flex:1">41 packets</span><span style="flex:1" class="m">Closes 9 Dec</span></div><div class="row" style="padding:14px 0;border-top:1px solid #2E5B41"><span style="flex:2">Soybean oil 5 L · Mohammadpur</span><span style="flex:1">35 bottles</span><span style="flex:1" class="m">Closes 9 Dec</span></div></div><div class="card" style="flex:2"><h2>Send a sealed quotation</h2><div class="in">Unit price ৳ 800</div><div class="in">Min 60 · Max 120 units</div><div class="in">Delivery date 11 Dec · valid 3 days</div><div class="in">Brand and quality notes</div><div class="card" style="background:#232119"><span class="w">Your price is among the middle quotes</span><span class="m">Other prices stay hidden.</span></div><button class="btn">Submit quotation</button></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":760}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign up (dark)</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+body{margin:0;line-height:1.5;font-family:'Kalpurush','Noto Sans Bengali',sans-serif;color:#EDF6F3}
+.p{width:390px;height:1000px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column}
+.top{background:#2E5B41;color:#F9F7EF;margin:16px 16px 0;padding:22px 20px;border-radius:24px;border-bottom:4px solid #D9D0AC}.top h1{margin:0;font-size:20px;font-weight:700}
+.main{flex:1;padding:20px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.card{background:#183524;border:1px solid #2E5B41;border-radius:20px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:12px}
+.btn{background:#D9D0AC;color:#06130B;border:0;border-radius:9999px;min-height:54px;font:600 16px 'Kalpurush','Noto Sans Bengali',sans-serif;width:100%}
+.alt{background:transparent;color:#D9D0AC;border:2px solid #D9D0AC}
+.m{color:#B6D4CA;font-size:13px}.w{color:#D9D0AC;font-weight:600}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar{height:10px;background:#06130B;border-radius:9999px;overflow:hidden}.bar i{display:block;height:100%;background:#A1F4C1;border-radius:9999px}
+.sv{background:#2E5B41;color:#A1F4C1;border-radius:9999px;padding:3px 12px;font-weight:600;font-size:13px}
+.nav{display:flex;background:#183524;margin:0 16px 16px;padding:8px;border-radius:9999px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:1px solid #2E5B41}.nav span{flex:1;text-align:center;padding:12px 0;font-size:13px;color:#B6D4CA;border-radius:9999px}.nav .a{background:#2E5B41;color:#A1F4C1;font-weight:700}
+.in{border:1px solid #44815D;border-radius:14px;min-height:54px;padding:0 16px;display:flex;align-items:center;box-sizing:border-box;background:#06130B;color:#B6D4CA}
+.dc{display:flex;gap:12px}.dc b{flex:1;min-height:56px;border:2px solid #70CF98;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;background:#06130B}
+.chip{border:1px solid #44815D;border-radius:9999px;padding:10px 18px;font-size:14px;background:#183524;color:#EDF6F3}.chip.s{background:#D9D0AC;color:#06130B;border-color:#D9D0AC}
+.step{height:6px;flex:1;border-radius:9999px;background:#2E5B41}.step.s{background:#A1F4C1}
+.lbl{font-size:13px;font-weight:600;color:#EDF6F3}
+</style>
+</helmet>
+<div class="p"><div class="main" style="padding:36px 28px;gap:20px"><div class="row" style="justify-content:flex-end;gap:6px"><span class="chip s">বাংলা</span><span class="chip">English</span><button aria-label="Switch to light theme" style="width:44px;height:44px;border-radius:9999px;display:flex;align-items:center;justify-content:center;flex:none;border:1px solid #44815D;background:#183524;color:#D9D0AC"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button></div><div class="row" style="gap:6px"><i class="step s"></i><i class="step s"></i><i class="step"></i></div><span class="m">Step 2 of 3 · Where should we deliver?</span><h1 style="margin:0;font-size:24px">Create your account</h1><div class="card"><span class="lbl">Area</span><div class="in">Mirpur 10 (demo)</div><span class="lbl">House, road or landmark</span><div class="in">House 12, Road 3</div><span class="lbl">Contact number for the delivery person</span><div class="in">+880 1XXX-XXXXXX</div><div class="row" style="background:#2E5B41;border-radius:14px;padding:12px"><span class="m" style="color:#A1F4C1">Only your assigned delivery person sees your full address, and only until delivery.</span></div></div><div class="card"><span class="lbl">People in your household (optional)</span><div class="row" style="justify-content:flex-start"><span class="chip">1-2</span><span class="chip s">3-4</span><span class="chip">5+</span></div></div><button class="btn">Create account</button><div style="text-align:center" class="m">Already have an account? <b style="color:#A1F4C1">Sign in</b></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

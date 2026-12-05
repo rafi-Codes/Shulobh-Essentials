@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Order (dark)</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+body{margin:0;line-height:1.5;font-family:'Kalpurush','Noto Sans Bengali',sans-serif;color:#EDF6F3}
+.p{width:390px;height:860px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column}
+.top{background:#2E5B41;color:#F9F7EF;margin:16px 16px 0;padding:22px 20px;border-radius:24px;border-bottom:4px solid #D9D0AC}.top h1{margin:0;font-size:20px;font-weight:700}
+.main{flex:1;padding:20px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.card{background:#183524;border:1px solid #2E5B41;border-radius:20px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:12px}
+.btn{background:#D9D0AC;color:#06130B;border:0;border-radius:9999px;min-height:54px;font:600 16px 'Kalpurush','Noto Sans Bengali',sans-serif;width:100%}
+.alt{background:transparent;color:#D9D0AC;border:2px solid #D9D0AC}
+.m{color:#B6D4CA;font-size:13px}.w{color:#D9D0AC;font-weight:600}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar{height:10px;background:#06130B;border-radius:9999px;overflow:hidden}.bar i{display:block;height:100%;background:#A1F4C1;border-radius:9999px}
+.sv{background:#2E5B41;color:#A1F4C1;border-radius:9999px;padding:3px 12px;font-weight:600;font-size:13px}
+.nav{display:flex;background:#183524;margin:0 16px 16px;padding:8px;border-radius:9999px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:1px solid #2E5B41}.nav span{flex:1;text-align:center;padding:12px 0;font-size:13px;color:#B6D4CA;border-radius:9999px}.nav .a{background:#2E5B41;color:#A1F4C1;font-weight:700}
+.in{border:1px solid #44815D;border-radius:14px;min-height:54px;padding:0 16px;display:flex;align-items:center;box-sizing:border-box;background:#06130B;color:#B6D4CA}
+.dc{display:flex;gap:12px}.dc b{flex:1;min-height:56px;border:2px solid #70CF98;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;background:#06130B}
+.chip{border:1px solid #44815D;border-radius:9999px;padding:10px 18px;font-size:14px;background:#183524;color:#EDF6F3}.chip.s{background:#D9D0AC;color:#06130B;border-color:#D9D0AC}
+.step{height:6px;flex:1;border-radius:9999px;background:#2E5B41}.step.s{background:#A1F4C1}
+.lbl{font-size:13px;font-weight:600;color:#EDF6F3}
+</style>
+</helmet>
+<div class="p"><div class="top"><h1>Your order</h1></div><div class="main"><div class="card"><div class="row"><h3>Soybean oil × 2</h3><span class="sv">Out for delivery</span></div><span class="m">Arriving today, 2 pm to 5 pm</span></div><div class="card" style="text-align:center"><h3>Your delivery code</h3><div class="dc"><b>4</b><b>7</b><b>2</b><b>9</b></div><span class="m">Tell this code to the delivery person only when you have checked your items at the door.</span></div><div class="card"><div class="row"><div><h3>Rafiq (demo)</h3><span class="m">Verified rider · 4.8 rating</span></div><button class="btn" style="width:96px">Call</button></div></div><button class="btn alt">Report a problem (add photo)</button></div><div class="nav"><span class="">Home</span><span class="a">Orders</span><span class="">Savings</span><span class="">Profile</span></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":860}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
