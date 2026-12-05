@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0;line-height:1.5;font-family:'Kalpurush','Noto Sans Bengali',sans-serif;color:#1E293B}
+.p{width:390px;height:1400px;box-sizing:border-box;background:#F8FAFC;display:flex;flex-direction:column}
+.top{background:#134E4A;color:#fff;margin:16px 16px 0;padding:22px 20px;border-radius:24px}.top h1{margin:0;font-size:20px;font-weight:700}
+.main{flex:1;padding:20px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:20px;box-shadow:0 4px 12px rgba(15,23,42,.06);display:flex;flex-direction:column;gap:12px}
+.btn{background:#134E4A;color:#fff;border:0;border-radius:9999px;min-height:54px;font:600 16px 'Kalpurush','Noto Sans Bengali',sans-serif;width:100%}
+.alt{background:#fff;color:#134E4A;border:2px solid #134E4A}
+.m{color:#475569;font-size:13px}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sv{background:#F0FDFA;color:#134E4A;border-radius:9999px;padding:3px 12px;font-weight:600;font-size:13px}
+.nav{display:flex;background:#fff;margin:0 16px 16px;padding:8px;border-radius:9999px;box-shadow:0 4px 12px rgba(15,23,42,.10)}.nav span{flex:1;text-align:center;padding:12px 0;font-size:13px;color:#475569;border-radius:9999px}.nav .a{background:#F0FDFA;color:#134E4A;font-weight:700}
+.chip{border:1px solid #94A3B8;border-radius:9999px;padding:10px 18px;font-size:14px;background:#fff;color:#1E293B;min-height:44px;box-sizing:border-box;display:flex;align-items:center}.chip.s{background:#134E4A;color:#fff;border-color:#134E4A}
+.lbl{font-size:13px;font-weight:600;color:#1E293B}
+.hr{border-top:1px solid #E2E8F0;padding-top:12px}
+</style>
+</helmet>
+<div class="p"><div class="top row"><h1>Profile · প্রোফাইল</h1><button aria-label="Switch to dark theme" style="width:44px;height:44px;border-radius:9999px;display:flex;align-items:center;justify-content:center;flex:none;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button></div>
+<div class="main">
+
+<div class="card"><div class="row" style="justify-content:flex-start;gap:16px"><div style="width:64px;height:64px;border-radius:9999px;background:#F0FDFA;color:#134E4A;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;flex:none">র</div><div><h2>Rahima (demo)</h2><div class="m">+880 1XXX-XXXXXX</div><div class="m">Mirpur 10 · household of 3-4</div></div></div><button class="btn alt" style="min-height:48px">Edit name and household size</button></div>
+
+<div class="card" style="background:#F0FDFA"><span class="m">Saved since you joined</span><h2>৳ 3,180</h2><span class="m">9 orders, after delivery and fees. Demo data.</span></div>
+
+<div class="card"><h3>Delivery address</h3><div>House 12, Road 3, Mirpur 10 <span class="m">(demo address)</span></div><div class="m">Contact for the delivery person: +880 1XXX-XXXXXX</div><div class="row" style="background:#F0FDFA;border-radius:14px;padding:12px"><span class="m" style="color:#134E4A">Only your assigned delivery person sees your full address, and only until delivery.</span></div><button class="btn alt" style="min-height:48px">Change address</button></div>
+
+<div class="card"><h3>Language · ভাষা</h3><div class="row" style="justify-content:flex-start"><span class="chip s">বাংলা</span><span class="chip">English</span></div><div class="hr"><h3 style="margin-bottom:12px">Theme</h3><div class="row" style="justify-content:flex-start"><span class="chip s">Light</span><span class="chip ">Dark</span></div></div></div>
+
+<div class="card"><h3>Notifications</h3><div class="row"><span>SMS messages</span><div class="row" style="gap:10px;flex:none"><span class="m" style="min-width:24px;text-align:right">On</span><span style="position:relative;width:48px;height:28px;border-radius:9999px;background:#134E4A;display:inline-block"><span style="position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:9999px;background:#fff"></span></span></div></div><div class="row"><span>In-app messages</span><div class="row" style="gap:10px;flex:none"><span class="m" style="min-width:24px;text-align:right">On</span><span style="position:relative;width:48px;height:28px;border-radius:9999px;background:#134E4A;display:inline-block"><span style="position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:9999px;background:#fff"></span></span></div></div><span class="m">Payment and delivery messages are always sent, so you never miss a delivery code.</span></div>
+
+<div class="card"><h3>Your data</h3><span class="m">You decide what Shulobh keeps. We hold only your phone number and delivery address.</span><button class="btn alt" style="min-height:48px">Download my data</button><div class="hr"><button class="btn alt" style="min-height:48px;color:#B91C1C;border-color:#B91C1C">Delete my account</button><div class="m" style="margin-top:8px">This removes your phone number and address. Orders still on the way must be delivered first.</div></div></div>
+
+<button class="btn alt">Sign out</button>
+
+</div><div class="nav"><span class="">Home</span><span class="">Orders</span><span class="">Savings</span><span class="a">Profile</span></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
