@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI forecast (dark)</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0;line-height:1.5;font-family:'Kalpurush','Noto Sans Bengali',sans-serif;color:#EDF6F3}
+.p{width:390px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column}
+.top{background:#2E5B41;color:#F9F7EF;border-bottom:4px solid #D9D0AC;margin:16px 16px 0;padding:22px 20px;border-radius:24px}.top h1{margin:0;font-size:20px;font-weight:700}
+.main{flex:1;padding:20px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.card{background:#183524;border:1px solid #2E5B41;border-radius:20px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:12px}
+.btn{background:#D9D0AC;color:#06130B;border:0;border-radius:9999px;min-height:54px;font:600 16px 'Kalpurush','Noto Sans Bengali',sans-serif;width:100%}
+.alt{background:transparent;color:#D9D0AC;border:2px solid #D9D0AC}
+.m{color:#B6D4CA;font-size:13px}.w{color:#D9D0AC;font-weight:600}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar{height:10px;background:#06130B;border-radius:9999px;overflow:hidden}.bar i{display:block;height:100%;background:#A1F4C1;border-radius:9999px}
+.sv{background:#2E5B41;color:#A1F4C1;border-radius:9999px;padding:3px 12px;font-weight:600;font-size:13px}
+.nav{display:flex;background:#183524;border:1px solid #2E5B41;margin:0 16px 16px;padding:8px;border-radius:9999px;box-shadow:0 4px 12px rgba(0,0,0,.4)}.nav span{flex:1;text-align:center;padding:12px 0;font-size:13px;color:#B6D4CA;border-radius:9999px}.nav .a{background:#2E5B41;color:#A1F4C1;font-weight:700}
+.in{border:1px solid #44815D;border-radius:14px;min-height:54px;padding:0 16px;display:flex;align-items:center;box-sizing:border-box;background:#06130B;color:#B6D4CA}
+.dc{display:flex;gap:12px}.dc b{flex:1;min-height:56px;border:2px solid #70CF98;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;background:#06130B}
+.chip{border:1px solid #44815D;border-radius:9999px;padding:10px 18px;font-size:14px;background:#183524;color:#EDF6F3}.chip.s{background:#D9D0AC;color:#06130B;border-color:#D9D0AC}
+.step{height:6px;flex:1;border-radius:9999px;background:#2E5B41}.step.s{background:#A1F4C1}
+.lbl{font-size:13px;font-weight:600;color:#EDF6F3}
+</style>
+</helmet>
+<div style="width:1000px;height:760px;box-sizing:border-box;background:#06130B;display:flex;flex-direction:column"><div class="top" style="display:flex;justify-content:space-between;align-items:center"><h1>Admin · AI insights</h1><span class="sv">Suggestions only</span></div><div class="row" style="justify-content:flex-start;gap:8px;padding:16px 28px 0"><span class="chip s">Demand forecast</span><span class="chip ">Suggested zones</span><span class="chip ">Award scoring</span></div><div style="flex:1;display:flex;gap:24px;padding:20px 28px 28px"><div class="card" style="flex:3"><div class="row"><div><h2>Soybean oil 5 L · Mirpur</h2><span class="m">Bottles pledged per week (demo data)</span></div><span class="sv">Medium confidence</span></div><svg viewBox="0 0 590 262" width="100%" role="img" aria-label="Weekly demand for soybean oil in Mirpur: six weeks of history and six weeks of forecast with a range band"><line x1="50" x2="556" y1="230.0" y2="230.0" stroke="#2E5B41" stroke-width="1"></line><text x="40" y="234.0" text-anchor="end" font-size="11" fill="#B6D4CA">0</text><line x1="50" x2="556" y1="168.0" y2="168.0" stroke="#2E5B41" stroke-width="1"></line><text x="40" y="172.0" text-anchor="end" font-size="11" fill="#B6D4CA">40</text><line x1="50" x2="556" y1="106.0" y2="106.0" stroke="#2E5B41" stroke-width="1"></line><text x="40" y="110.0" text-anchor="end" font-size="11" fill="#B6D4CA">80</text><line x1="50" x2="556" y1="44.0" y2="44.0" stroke="#2E5B41" stroke-width="1"></line><text x="40" y="48.0" text-anchor="end" font-size="11" fill="#B6D4CA">120</text><polygon points="280,127.7 326,109.1 372,99.79999999999998 418,88.94999999999999 464,65.69999999999999 510,40.900000000000006 556,47.099999999999994 556,109.1 510,93.6 464,109.1 418,126.14999999999999 372,130.8 326,133.89999999999998" fill="#2E5B41"></polygon><polyline points="50,155.6 96,149.39999999999998 142,144.75 188,135.45 234,140.1 280,127.7" fill="none" stroke="#A1F4C1" stroke-width="3"></polyline><polyline points="280,127.7 326,121.5 372,115.3 418,107.55 464,87.4 510,67.25 556,78.1" fill="none" stroke="#D9D0AC" stroke-width="3" stroke-dasharray="7 5"></polyline><line x1="280" x2="280" y1="20" y2="230" stroke="#B6D4CA" stroke-dasharray="3 4"></line><text x="274" y="30" text-anchor="end" font-size="11" fill="#B6D4CA">Today</text><text x="50" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">26 Oct</text><text x="142" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">9 Nov</text><text x="234" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">23 Nov</text><text x="326" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">7 Dec</text><text x="418" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">21 Dec</text><text x="510" y="252" text-anchor="middle" font-size="11" fill="#B6D4CA">4 Jan</text></svg><div class="row" style="justify-content:flex-start;gap:20px;font-size:13px"><span class="m"><b style="color:#A1F4C1">━</b> Actual</span><span class="m"><b style="color:#D9D0AC">╌</b> Forecast</span><span class="m">Shaded: likely range</span></div></div><div style="flex:2;display:flex;flex-direction:column;gap:16px"><div class="card"><h3>How sure is it?</h3><span class="m">Model error 9% against 14% for the simple seasonal baseline, tested on the last 8 weeks. Only 11 weeks of history, so the range is wide.</span><span class="m">Ramadan starts around 8 Feb 2027. The model expects oil demand to rise in the weeks before.</span></div><div class="card" style="background:#232119;border-color:#D9D0AC"><h3>Suggestion for you</h3><span class="m">Open the next Mirpur oil campaign about 4 days earlier. Expected demand passes 90 bottles in the week of 28 Dec.</span><div class="row" style="justify-content:flex-start"><button class="btn" style="width:auto;padding:0 18px">Create draft campaign</button><button class="btn alt" style="width:auto;padding:0 18px">Dismiss</button></div></div><span class="m">Forecasts only guide you. They never block or change a campaign.</span></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":760}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
