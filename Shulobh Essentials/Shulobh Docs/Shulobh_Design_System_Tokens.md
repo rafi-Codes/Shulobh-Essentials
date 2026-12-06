@@ -55,23 +55,23 @@ Color tokens separate semantic intent from hex values so themes can evolve witho
 
 | Token Name | Hex Value | Semantic Role |
 | :---- | :---- | :---- |
-| **\--color-surface-page** | **■** \#FFFFFF | Primary page and modal background |
-| **\--color-surface-subtle** | **■** \#F8FAFC | Alternating table rows, sidebars, and recessed cards |
-| **\--color-surface-muted** | **■** \#F1F5F9 | Disabled controls and secondary container fills |
-| **\--color-text-primary** | **■** \#1E293B | High-contrast primary text for Kalpurush copy |
-| **\--color-text-secondary** | **■** \#475569 | Supporting descriptions, labels, and secondary metadata |
-| **\--color-text-muted** | **■** \#64748B | Placeholders, hints, and non-critical annotations |
-| **\--color-border-default** | **■** \#CBD5E1 | Standard dividers, table rules, and input outlines |
-| **\--color-border-strong** | **■** \#94A3B8 | Focused or emphasized structural borders |
+| **\--color-surface-page** | \#FFFFFF | Primary page and modal background |
+| **\--color-surface-subtle** | \#F8FAFC | Alternating table rows, sidebars, and recessed cards |
+| **\--color-surface-muted** | \#F1F5F9 | Disabled controls and secondary container fills |
+| **\--color-text-primary** | \#1E293B | High-contrast primary text for Kalpurush copy |
+| **\--color-text-secondary** | \#475569 | Supporting descriptions, labels, and secondary metadata |
+| **\--color-text-muted** | \#64748B | Placeholders, hints, and non-critical annotations |
+| **\--color-border-default** | \#CBD5E1 | Standard dividers, table rules, and input outlines |
+| **\--color-border-strong** | \#94A3B8 | Focused or emphasized structural borders |
 
 **2.3 Semantic Feedback Tokens**
 
 | Token Name | Hex Value | Semantic Role |
 | :---- | :---- | :---- |
-| **\--color-status-success** | **■** \#15803D | Confirmation messages, completed states, and valid badges |
-| **\--color-status-warning** | **■** \#B45309 | Cautionary alerts and pending review states |
-| **\--color-status-danger** | **■** \#B91C1C | Error states, destructive actions, and validation failures |
-| **\--color-status-info** | **■** \#0369A1 | Informational banners and neutral status indicators |
+| **\--color-status-success** | \#15803D | Confirmation messages, completed states, and valid badges |
+| **\--color-status-warning** | \#B45309 | Cautionary alerts and pending review states |
+| **\--color-status-danger** | \#B91C1C | Error states, destructive actions, and validation failures |
+| **\--color-status-info** | \#0369A1 | Informational banners and neutral status indicators |
 
 **03  Spacing, Layout & Corner Radius Tokens**
 
