@@ -5,7 +5,7 @@
 
 **Overview:** This document defines the foundational design tokens for the Shulobh Design System, standardized on the Kalpurush typeface across headings, body copy, labels, and tabular UI elements. Tokens provide a single source of truth that synchronizes design specifications with front-end stylesheets, component libraries, and accessibility benchmarks.
 
-| Font Standard — KalpurushAll text styles in this document and across Shulobh product surfaces specify 'Kalpurush' as the primary font family. Because Bengali and mixed Bengali-Latin scripts have taller vertical ascenders, descenders, and conjunct glyphs than Latin-only faces, line heights and vertical spacing tokens are calibrated to prevent clipping and crowding. |
+| Font Standard — Kalpurush All text styles in this document and across Shulobh product surfaces specify 'Kalpurush' as the primary font family. Because Bengali and mixed Bengali-Latin scripts have taller vertical ascenders, descenders, and conjunct glyphs than Latin-only faces, line heights and vertical spacing tokens are calibrated to prevent clipping and crowding. |
 | :---- |
 
 **01  Typography Tokens (Kalpurush)**
