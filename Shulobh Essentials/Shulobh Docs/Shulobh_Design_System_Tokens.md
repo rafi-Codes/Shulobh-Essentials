@@ -45,11 +45,11 @@ Color tokens separate semantic intent from hex values so themes can evolve witho
 
 | Token Name | Hex Value | Semantic Role |
 | :---- | :---- | :---- |
-| **\--color-brand-primary** | **■** \#134E4A | Primary actions, active states, and structural anchors |
-| **\--color-brand-primary-hover** | **■** \#0F3D3A | Hover and pressed states for primary controls |
-| **\--color-brand-primary-subtle** | **■** \#F0FDFA | Tinted surfaces, highlight rows, and pill backgrounds |
-| **\--color-accent-warm** | **■** \#B45309 | Secondary highlights, key markers, and callout accents |
-| **\--color-accent-warm-subtle** | **■** \#FFFBEB | Warm notice and advisory surface tint |
+| **\--color-brand-primary** | \#134E4A | Primary actions, active states, and structural anchors |
+| **\--color-brand-primary-hover** | \#0F3D3A | Hover and pressed states for primary controls |
+| **\--color-brand-primary-subtle** | \#F0FDFA | Tinted surfaces, highlight rows, and pill backgrounds |
+| **\--color-accent-warm** | \#B45309 | Secondary highlights, key markers, and callout accents |
+| **\--color-accent-warm-subtle** | \#FFFBEB | Warm notice and advisory surface tint |
 
 **2.2 Neutral Surface, Text & Border Tokens**
 
